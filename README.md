@@ -6,3 +6,5 @@ Homebrew formulas for [Oopsy](https://github.com/sohan-bhat/oopsy), undo for des
 brew install sohan-bhat/tap/oopsy
 oops init
 ```
+
+Built by [Sohan Bhat](https://sohanbhat.me/).
